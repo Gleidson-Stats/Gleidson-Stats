@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Gleidson Soares · G Soares Analytics</h1>
-  <p><strong>Estatístico e Engenheiro de Dados</strong><br/>
+  <p><strong>Engenheiro de Dados · Graduando em Estatística (UEM)</strong><br/>
   Análises estatísticas para pesquisas acadêmicas e soluções de dados para pequenas empresas.</p>
 
   <p>
@@ -43,7 +43,7 @@
 |---|---|---|---|---|
 | **[Classificação de variedades de feijão](https://gleidson-stats.github.io/dry-bean-classification/)** | Pesquisa | Análise discriminante linear no *Dry Bean Dataset* (13.611 grãos, 7 variedades): 89,4% de acurácia, Kappa 0,872 e AUC 0,992, comparada a uma árvore de decisão | R, MASS, caret, pROC, Quarto | ✅ [Relatório](https://gleidson-stats.github.io/dry-bean-classification/) · [Código](https://github.com/Gleidson-Stats/dry-bean-classification) |
 | **Sistema de gestão para clínica de podologia** | Empresa | Cadastro de pacientes, anamnese, agenda e termos de consentimento, com API REST autenticada e backup automático | FastAPI, PostgreSQL, Flutter, Docker | 🔜 Estudo de caso em breve |
-| **Pipeline e análise de e-commerce** | Empresa | Pipeline de dados com Python, PostgreSQL e dbt, mais análise RFM, coortes de retenção e atrasos de entrega | Python, PostgreSQL, dbt, R, Quarto | 🛠️ Em desenvolvimento |
+| **[Pipeline e análise de e-commerce](https://github.com/Gleidson-Stats/olist-ecommerce-analytics)** | Empresa | Pipeline ELT com ~100 mil pedidos da Olist: 20 modelos dbt, 58 testes de qualidade e CI. Análise RFM, de coortes e de atrasos em desenvolvimento | Python, PostgreSQL, dbt, GitHub Actions | ✅ [Código](https://github.com/Gleidson-Stats/olist-ecommerce-analytics) · [Docs](https://gleidson-stats.github.io/olist-ecommerce-analytics/) |
 | **Kit estatístico do pesquisador** | Pesquisa | Guia de escolha de testes e calculadora de tamanho amostral online | R, Quarto, shinylive | 🛠️ Em desenvolvimento |
 
 ---
@@ -60,7 +60,7 @@
 
 ## 👤 Sobre mim
 
-Sou estatístico e atuo como Tech Lead de dados. No dia a dia estruturo times, pipelines ETL/ELT, modelagem dimensional e governança de dados. Na G Soares Analytics, levo esse mesmo rigor para pesquisadores e empresas que precisam de respostas confiáveis a partir dos próprios dados.
+Sou Tech Lead de dados e graduando em Estatística pela UEM (conclusão em 2027). No dia a dia estruturo times, pipelines ETL/ELT, modelagem dimensional e governança de dados. Na G Soares Analytics, levo esse mesmo rigor para pesquisadores e empresas que precisam de respostas confiáveis a partir dos próprios dados.
 
 ---
 
@@ -69,7 +69,7 @@ Sou estatístico e atuo como Tech Lead de dados. No dia a dia estruturo times, p
 
 <br/>
 
-**Statistician & Data Engineer, founder of G Soares Analytics.**
+**Data Engineer and Statistics undergraduate (UEM, 2027), founder of G Soares Analytics.**
 
 I help researchers and small businesses turn data into reliable answers:
 
