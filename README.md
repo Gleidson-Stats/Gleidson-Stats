@@ -13,6 +13,9 @@
     <a href="https://www.linkedin.com/in/gleidson-soares-stats/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
+    <a href="https://www.upwork.com/freelancers/~0198e48fb454a92654" target="_blank">
+      <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
+    </a>
   </p>
   <sub>📍 Maringá, PR · Atendimento remoto em todo o Brasil · Atendimento em português e inglês</sub>
 </div>
@@ -77,6 +80,6 @@ I help researchers and small businesses turn data into reliable answers:
 - **Research:** sample size planning, hypothesis testing, regression and mixed models, psychometrics (EFA/CFA, reliability), and reproducible reports in R and Quarto.
 - **Business:** PostgreSQL + dbt data pipelines, data quality tests, KPIs and dashboards, customer segmentation, and demand forecasting.
 
-Fixed-scope, fixed-price projects with full code and documentation. Contact: [gleidson.stats@gmail.com](mailto:gleidson.stats@gmail.com) · [Website](https://gleidson-stats.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/gleidson-soares-stats/)
+Fixed-scope, fixed-price projects with full code and documentation. Contact: [gleidson.stats@gmail.com](mailto:gleidson.stats@gmail.com) · [Website](https://gleidson-stats.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/gleidson-soares-stats/) · [Upwork](https://www.upwork.com/freelancers/~0198e48fb454a92654)
 
 </details>
